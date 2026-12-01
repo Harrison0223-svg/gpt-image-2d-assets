@@ -1,5 +1,7 @@
 # GPT Image 2D Assets
 
+Development continues in [GPT Image Game Assets](https://github.com/Harrison0223-svg/gpt-image-game-assets). For current installation instructions and new features, start there. See the [contributor guide](CONTRIBUTING.md) for where to send changes.
+
 Pick a style, make a sprite sheet, and turn it into a GIF. A pair of Codex skills for making and reviewing 2D art with Codex's current GPT-image-2.5 workflow.
 
 The main workflow is Codex. In the current setup, GPT-image-2.5 can remove backgrounds and generate continuous frames. Always inspect the returned files: model output can still drift between frames or change an identity.
